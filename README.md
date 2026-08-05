@@ -17,8 +17,8 @@ Built by Domera Space.
 
 Go to **Versions** on the right side of this GitHub page, open the latest release, and download:
 
-- `DS Pulse.exe` — the app
-- `DS Pulse.exe.sig` — its signature, keep it next to the exe, the app checks it on update
+- `DS Pulse.exe` - the app
+- `DS Pulse.exe.sig` - its signature, keep it next to the exe, the app checks it on update
 
 Run `DS Pulse.exe`. No install, no Python, nothing else needed.
 
@@ -54,12 +54,12 @@ Paid version be found on [pulse.domeraspace.com](pulse.domeraspace.com)
 
 ## Usage
 
-- **Creator Database** — your roster, one row per channel
-- **Calculations** — rate estimates and channel stats
-- **Sponsor Tracker / Sponsors Database** — scanned sponsor history across every channel you track
-- **Niches** — auto-detected niches per creator, editable
-- **Lead Finder** — search channels by brand fit
-- **Model Tuner** — adjust how the scoring model weighs signals
-- **Tracker** — portfolio dashboard: momentum, forecasts, shared sponsors across your roster
+- **Creator Database** - your roster, one row per channel
+- **Calculations** - rate estimates and channel stats
+- **Sponsor Tracker / Sponsors Database** - scanned sponsor history across every channel you track
+- **Niches** - auto-detected niches per creator, editable
+- **Lead Finder** - search channels by brand fit
+- **Model Tuner** - adjust how the scoring model weighs signals
+- **Tracker** - portfolio dashboard: momentum, forecasts, shared sponsors across your roster
 
 
