@@ -50,7 +50,7 @@ Activate a license from Settings → License. One key, one machine at a time, de
 
 ## License
 
-Paid version be found on [pulse.domeraspace.com](pulse.domeraspace.com)
+Paid version be found on [pulse.domeraspace.com](https://pulse.domeraspace.com)
 
 ## Usage
 
